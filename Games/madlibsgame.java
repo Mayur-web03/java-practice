@@ -22,11 +22,10 @@ public class madlibsgame {
       adjective3 = scanner.nextLine();
       
       System.out.println("\nToday I went to a " + adjective1 + "Zoo.");
-      System.out.print("In an exhibit, I saw a " + noun1 + ".");
-      System.out.print(noun1 + "was" + adjective2 + " and " + verb + "!");
-      System.out.print("I was " + adjective3 + "!");
+      System.out.print("In an exhibit, I saw a " + noun + ".");
+      System.out.print(noun + " was " + adjective2 + " and " + verb1 + "!");
+      System.out.print(" I was " + adjective3 + "!");
 
       scanner.close();
     }
 }
-
